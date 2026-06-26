@@ -39,7 +39,7 @@ const renameFile = (req, res) => {
 
   const fileIndex = files.findIndex((f) => f.id === id);
   if (fileIndex === -1) return res.status(404).json({ error: "File not found" });
-
+        
   files[fileIndex].name = name;
   db.saveFiles(files);
 
